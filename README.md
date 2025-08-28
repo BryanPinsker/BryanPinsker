@@ -2,8 +2,6 @@
 
 Cyber Security Engineer based in Tel Aviv.
 
-I work primarily with Node.js/TypeScript and enjoy building small, fun personal projects.
-
 ## Primary
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
