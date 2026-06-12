@@ -26,5 +26,5 @@ Cyber Security Engineer based in Tel Aviv.
 
 ## Interests
 
-Building self-hosted apps, continually exploring new technologies, and recently diving into AI.
+AI, Building self-hosted apps, continually exploring new technologies.
 
